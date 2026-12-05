@@ -3,26 +3,46 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Pagina niet gevonden - Jurre Thielemans</title>
-    <link rel="icon" href="https://jurre-thielemans.netlify.app/favicon/favicon.svg" type="image/svg+xml">
+    <title>Jurre Thielemans - Portfolio student systeem- en netwerkbeheer</title>
+    <meta name="description" content="Portfolio van Jurre Thielemans, student systeem- en netwerkbeheer aan AP Hogeschool. Bekijk mijn projecten en neem contact op.">
     <link rel="stylesheet" href="https://jurre-thielemans.netlify.app/css/tailwind.css">
     <link rel="stylesheet" href="https://jurre-thielemans.netlify.app/css/style.css">
+    <link rel="icon" type="image/png" href="https://jurre-thielemans.netlify.app/favicon/favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="https://jurre-thielemans.netlify.app/favicon/favicon.svg" />
+    <link rel="shortcut icon" href="https://jurre-thielemans.netlify.app/favicon/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="https://jurre-thielemans.netlify.app/favicon/apple-touch-icon.png" />
+    <link rel="manifest" href="https://jurre-thielemans.netlify.app/favicon/web-app-manifest-192x192.png" />
 </head>
-<body class="p-4">
+<body class="min-h-screen">
+    <a href="#inhoud" class="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2 focus:rounded-lg focus:bg-white focus:px-4 focus:py-2 focus:outline-rose-700">Ga naar de inhoud</a>
+    <header class="flex flex-wrap items-center sm:place-content-between border-b border-color-donkergroen mx-4 my-2 justify-between">
+        <img class="w-30 mx-8 my-4" src="https://jurre-thielemans.netlify.app/images/logo.png" alt="Logo">
+        <input type="checkbox" id="menu-knop" class="peer sr-only">
+            <label for="menu-knop" class="cursor-pointer rounded-lg border donkergroen border-color-donkergroen px-3 py-3 mx-8 peer-focus-visible:outline-2 sm:hidden">
+            <svg xmlns="http://www.w3.org/2000/svg" 
+            viewBox="0 0 24 24" 
+            fill="currentColor" 
+            class="size-6">
+  <path fill-rule="evenodd" d="M3 6.75A.75.75 0 0 1 3.75 6h16.5a.75.75 0 0 1 0 1.5H3.75A.75.75 0 0 1 3 6.75ZM3 12a.75.75 0 0 1 .75-.75h16.5a.75.75 0 0 1 0 1.5H3.75A.75.75 0 0 1 3 12Zm0 5.25a.75.75 0 0 1 .75-.75h16.5a.75.75 0 0 1 0 1.5H3.75a.75.75 0 0 1-.75-.75Z" clip-rule="evenodd" />
+</svg>
+
+            </label>
+        <nav class="px-4 mx-4 my-2 hidden w-full peer-checked:block sm:block sm:w-auto">
+            <ul class="flex flex-col sm:flex-row sm:justify-between gap-2">
+                <li><a href="https://jurre-thielemans.netlify.app" class="block px-3 py-2 font-bold text-3xl donkergroen rounded-lg uppercase focus-visible:outline-2 focus-visible:outline-rose-700">Home</a></li>
+                <li><a href="https://jurre-thielemans.netlify.app/portfolio" class="block px-3 py-2 font-bold text-3xl groen uppercase rounded-lg focus-visible:outline-2 focus-visible:outline-rose-700">Portfolio</a></li>
+                <li><a href="https://jurre-thielemans.netlify.app/contact" class="block px-3 py-2 font-bold text-3xl groen uppercase rounded-lg focus-visible:outline-2 focus-visible:outline-rose-700">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
     <main class="mx-auto max-w-2xl p-6">
         <h1 class="text-3xl font-bold donkergroen">404 - Pagina bestaat niet</h1>
-        <p class="my-4">Elaba, het adres dat je probeert te bereiken bestaat niet. Hieronder kan je terug naar mijn portfoliowebsite.</p>
-            <div class="grid grid-cols-2 gap-4">
-                <div>
-                    <img src="https://jurre-thielemans.netlify.app/images/logo.png" alt="logo" class="w-48">
-                </div>
-                <div class="mt-4">
-                    <a href="https://jurre-thielemans.netlify.app/" class="rounded-xl background-color-donkergroen text-white p-2 my-2 w-full">Naar de startpagina</a><br><br>
-                    <a href="https://jurre-thielemans.netlify.app/portfolio.html" class="rounded-xl background-color-donkergroen text-white p-2 my-2 w-full">Naar mijn portfolio</a><br><br>
-                    <a href="https://jurre-thielemans.netlify.app/contact.html" class="rounded-xl background-color-donkergroen text-white p-2 my-2 w-full">Contact opnemen</a>
-                </div>
-                
-               </div>
+        <p class="my-4">Elaba, het adres dat je probeert te bereiken bestaat niet. Via het hoofdmenu hier boven kan je terug naar mijn website</p>
+            
     </main>
+    <footer class="p-4 sm:flex items-center sm:place-content-between clear-both fixed bottom-0 left-0 w-full">
+        <p class="">&copy; Jurre Thielemans 2026</p>
+        <a class="sm:float-right px-4 py-2 rounded-lg focus-visible:outline-2 focus-visible:outline-rose-700" href="https://jurre-thielemans.netlify.app/404">Terug naar boven</a>
+    </footer>
 </body>
 </html>
