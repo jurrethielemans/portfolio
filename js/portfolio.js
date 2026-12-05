@@ -30,7 +30,7 @@ const sjabloon = document.getElementById("sjabloon");
 
             const link = kaartje.querySelector('[data-veld="link"]');
             link.href = project.link;
-            link.textContent = "Bekijk " + project.titel;
+            link.textContent = "Meer over " + project.titel;
 
             lijst.append(kaartje);
         }
