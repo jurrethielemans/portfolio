@@ -29,3 +29,6 @@ footer{
     outline-style: solid;
     outline-color: #61ab6e;
 }
+body {
+font-family: "Fira Sans", sans-serif;
+}
