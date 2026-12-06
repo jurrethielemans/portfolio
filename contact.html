@@ -20,7 +20,7 @@
     <script defer src="js/jaar.js"></script>
 </head>
 <body class="min-h-screen">
-    <a href="#inhoud" class="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2 focus:rounded-lg focus:bg-white focus:px-4 focus:py-2 focus:outline-rose-700">Ga naar de inhoud</a>
+    <a href="#inhoud" class="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2 focus:rounded-lg focus:bg-white focus:px-4 focus:py-2 focus:outline-yellow-500">Ga naar de inhoud</a>
     <header class="flex flex-wrap items-center sm:place-content-between border-b border-color-donkergroen mx-4 my-2 justify-between">
         <img class="w-30 mx-8 my-4" src="images/logo.png" alt="Logo">
         <input type="checkbox" id="menu-knop" class="peer sr-only">
@@ -35,9 +35,9 @@
             </label>
         <nav class="px-4 mx-4 my-2 hidden w-full peer-checked:block sm:block sm:w-auto">
             <ul class="flex flex-col sm:flex-row sm:justify-between gap-2">
-                <li><a href="index.html" class="block px-3 py-2 font-bold text-3xl groen rounded-lg uppercase focus-visible:outline-2 focus-visible:outline-rose-700">Home</a></li>
-                <li><a href="portfolio.html" class="block px-3 py-2 font-bold text-3xl groen uppercase rounded-lg focus-visible:outline-2 focus-visible:outline-rose-700">Portfolio</a></li>
-                <li><a href="contact.html" class="block px-3 py-2 font-bold text-3xl donkergroen uppercase rounded-lg focus-visible:outline-2 focus-visible:outline-rose-700">Contact</a></li>
+                <li><a href="index.html" class="block px-3 py-2 font-bold text-3xl groen rounded-lg uppercase focus-visible:outline-2 focus-visible:outline-yellow-500">Home</a></li>
+                <li><a href="portfolio.html" class="block px-3 py-2 font-bold text-3xl groen uppercase rounded-lg focus-visible:outline-2 focus-visible:outline-yellow-500">Portfolio</a></li>
+                <li><a href="contact.html" class="block px-3 py-2 font-bold text-3xl donkergroen uppercase rounded-lg focus-visible:outline-2 focus-visible:outline-yellow-500">Contact</a></li>
             </ul>
         </nav>
     </header>
@@ -49,24 +49,24 @@
         <form method="POST" name="contact" data-netlify="true" class="grid md:grid-cols-2 gap-4">
             <div>
                 <label for="voornaam">Voornaam</label>
-                <input type="text" name="voornaam" id="voornaam" class="mt-1 w-full rounded-lg border-color-donkergroen background-color-groen px-3 py-2 border-2 focus-visible:outline-2 focus-visible:outline-rose-700">
+                <input type="text" name="voornaam" id="voornaam" class="mt-1 w-full rounded-lg border-color-donkergroen background-color-groen px-3 py-2 border-2 focus-visible:outline-2 focus-visible:outline-yellow-500">
             </div>
             <div>
                 <label for="achternaam">Achternaam</label>
-                <input type="text" name="achternaam" id="Achternaam" class="mt-1 w-full rounded-lg border-color-donkergroen background-color-groen px-3 py-2 border-2 focus-visible:outline-2 focus-visible:outline-rose-700">
+                <input type="text" name="achternaam" id="Achternaam" class="mt-1 w-full rounded-lg border-color-donkergroen background-color-groen px-3 py-2 border-2 focus-visible:outline-2 focus-visible:outline-yellow-500">
             </div>
             <div class="sm:col-span-2">
                 <label for="mail">E-mail <span class="text-red-700" aria-hidden="true">*</span></label>
-                <input type="email" name="email" id="mail" autocomplete="email" required aria-describedby="mail-hulp" class="peer mt-1 w-full rounded-lg user-invalid:border-red-700 border-color-donkergroen background-color-groen px-3 py-2 border-2 focus-visible:outline-2 focus-visible:outline-rose-700">
+                <input type="email" name="email" id="mail" autocomplete="email" required aria-describedby="mail-hulp" class="peer mt-1 w-full rounded-lg user-invalid:border-red-700 border-color-donkergroen background-color-groen px-3 py-2 border-2 focus-visible:outline-2 focus-visible:outline-yellow-500">
                 <p id="mail-hulp" class="mt-1">Vul een e-mailadres in zoals naam@voorbeeld.be</p>
                 <p class="mt-1 hidden text-red-700 peer-user-invalid:block">Dit e-mailadres klopt niet. Vul het in zoals naam@voorbeeld.be</p>
             </div>
             <div class="sm:col-span-2">
                 <label for="bericht">Bericht <span class="text-red-700" aria-hidden="true">*</span></label>
-                <textarea name="bericht" id="bericht" required rows="5" class="peer mt-1 w-full rounded-lg border-2 border-color-donkergroen user-invalid:border-red-700 background-color-groen px-3 py-2 focus-visible:outline-2 focus-visible:outline-rose-700"></textarea>
+                <textarea name="bericht" id="bericht" required rows="5" class="peer mt-1 w-full rounded-lg border-2 border-color-donkergroen user-invalid:border-red-700 background-color-groen px-3 py-2 focus-visible:outline-2 focus-visible:outline-yellow-500"></textarea>
                 <p class="mt-1 hidden text-red-700 peer-user-invalid:block">Het bericht mag niet leeg blijven.</p>
             </div>
-            <button type="submit" class="mt-1 text-white px-5 py-2 background-color-donkergroen rounded-lg justify-self-start focus-visible:outline-2 focus-visible:outline-rose-700">Verstuur</button>
+            <button type="submit" class="mt-1 text-white px-5 py-2 background-color-donkergroen rounded-lg justify-self-start focus-visible:outline-2 focus-visible:outline-yellow-500">Verstuur</button>
         </form>
         <div id="kaart" class="relative z-0 mt-4 h-80 rounded-lg"></div>
     </main>
@@ -82,7 +82,7 @@
     </div>
     <footer class="p-4 mt-4 sm:flex items-center sm:place-content-between clear-both ">
         <p>&copy; <span data-jaar>2026</span> Jurre Thielemans</p>
-        <a class="sm:float-right px-4 py-2 rounded-lg focus-visible:outline-2 focus-visible:outline-rose-700" href="contact.html">terug naar boven</a>
+        <a class="sm:float-right px-4 py-2 rounded-lg focus-visible:outline-2 focus-visible:outline-yellow-500" href="contact.html">terug naar boven</a>
     </footer>
 </body>
 </html>
