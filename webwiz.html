@@ -10,15 +10,17 @@
     <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/tailwind.css">
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/input.css">
     <link rel="icon" type="image/png" href="favicon/favicon-96x96.png" sizes="96x96" />
     <link rel="icon" type="image/svg+xml" href="favicon/favicon.svg" />
     <link rel="shortcut icon" href="favicon/favicon.ico" />
     <link rel="apple-touch-icon" sizes="180x180" href="favicon/apple-touch-icon.png" />
     <link rel="manifest" href="/favicon/web-app-manifest-192x192.png" />
     <script defer src="js/jaar.js"></script>
+    <script defer src="js/dark-mode.js"></script>
 </head>
-<body class="min-h-screen">
-    <a href="#inhoud" class="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2 focus:rounded-lg focus:bg-white focus:px-4 focus:py-2 focus:outline-yellow-500">Ga naar de inhoud</a>
+<body class="min-h-screen bg-white text-black dark:bg-gray-900 dark:text-white">
+    <a href="#inhoud" class="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2 focus:rounded-lg focus:bg-white dark:focus:bg-gray-900 focus:px-4 focus:py-2 focus:outline-yellow-500">Ga naar de inhoud</a>
     <header class="flex flex-wrap items-center sm:place-content-between border-b border-color-donkergroen mx-4 my-2 justify-between">
         <img class="w-30 mx-8 my-4" src="images/logo.png" alt="Logo">
         <input type="checkbox" id="menu-knop" class="peer sr-only">
@@ -35,7 +37,7 @@
             <ul class="flex flex-col sm:flex-row sm:justify-between gap-2">
                 <li><a href="index.html" class="block px-3 py-2 font-bold text-3xl groen rounded-lg uppercase focus-visible:outline-2 focus-visible:outline-yellow-500">Home</a></li>
                 <li class="group relative"><a href="portfolio.html" class="block px-3 py-2 font-bold text-3xl donkergroen uppercase rounded-lg focus-visible:outline-2 focus-visible:outline-yellow-500">Portfolio</a>
-                <ul class="absolute left-0 top-full z-10 hidden min-w-56 rounded-lg border border-color-donkergroen bg-white p-2 shadow group-hover:block group-focus-within:block">
+                <ul class="absolute left-0 top-full z-10 hidden min-w-56 rounded-lg border border-color-donkergroen bg-white dark:bg-gray-800 p-2 shadow group-hover:block group-focus-within:block">
                     <li><a href="webwiz.html" class="block uppercase rounded px-3 donkergroen py-2 font-bold hover:bg-gray-100 focus-visible:outline-2 focus-visible:outline-yellow-500">WebWiz</a>
                     </li>
                     <li><a href="project2.html" class="block uppercase groen rounded px-3 py-2 font-bold hover:bg-gray-100 focus-visible:outline-2 focus-visible:outline-yellow-500">project 2</a>
@@ -49,32 +51,37 @@
                 <li><a href="contact.html" class="block px-3 py-2 font-bold text-3xl groen uppercase rounded-lg focus-visible:outline-2 focus-visible:outline-yellow-500">Contact</a></li>
             </ul>
         </nav>
+        <button type="button" id="modus-knop" class="absolute sm:right-6 right-12 top-8 -translate-y-1/2 border border-color-donkergroen donkergroen rounded-lg bg-gray-200 px-3 py-1 text-sm text-black hover:bg-gray-300 dark:bg-gray-700 dark:text-white dark:hover:bg-gray-600 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-yellow-500">
+            <svg id="zon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-sun preview-icon"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+
+            <svg id="maan" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-moon preview-icon"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"/></svg>
+        </button>
     </header>
      <div class="md:grid md:grid-cols-3 md:gap-4">
      
     <main class="mb-4 col-span-2 max-w-2xl mx-auto p-4" id="inhoud">
         <h1 class="py-2 donkergroen text-4xl font-bold">Webwiz</h1>
-        <p class="pb-2">In deze opdracht tekende we het netwerk uit voor een klein groeiend bedrijf. compleet met bekabelingsplan, aankooplijst, rack layout en Patch plan. Dit was een groepswerk die ik samen met mijn medestudent Nikita Petrov maakte. Met een resultaat van 17/20 mag ik wel trots zijn op het geleverde werk.</p>
+        <p class="pb-2">In deze opdracht tekenden we het netwerk uit voor een klein groeiend bedrijf. Compleet met bekabelingsplan, aankooplijst, rack layout en patch plan. Dit was een groepswerk dat ik samen met mijn medestudent Nikita Petrov maakte. Met een resultaat van 17/20 mogen we wel trots zijn op het geleverde werk.</p>
         <section aria-labelledby="slideshow-titel" class="mt-6">
             <h2 id="slideshow-titel" class="text-xl font-bold">Deliverables</h2>
     <div tabindex="0" role="region" aria-label="Schermafbeeldingen van Webwiz" class="mt-4 flex snap-x snap-mandatory overflow-x-auto scroll-smooth rounded-lg border-3 border-color-donkergroen motion-reduce:scroll-auto focus-visible:outline-2 focusvisible:outline-offset-2 focus-visible:outline-yellow-500">
     <figure id="dia-1" class="w-full shrink-0 snap-center">
         <img src="images/bekabelingsplan.webp" alt="Het bekabelingsplan voor webwiz" width="1134" height="681" class="aspect-video w-full object-cover">
-        <figcaption class="p-3 text-sm text-gray-700">Dia 1 van 3: Het bekabelingsplan voor Webwiz</figcaption>
+        <figcaption class="p-3 text-sm text-gray-700 dark:text-gray-300">Dia 1 van 3: Het bekabelingsplan voor Webwiz</figcaption>
     </figure>
     <figure id="dia-2" class="w-full shrink-0 snap-center">
         <img src="images/aankooplijst.webp" alt="De aankooplijst voor Webwiz" loading="lazy" width="1006" height="607" class="aspect-video w-full object-cover">
-    <figcaption class="p-3 text-sm text-gray-700">Dia 2 van 3: Een deel van de aankooplijst voor Webwiz</figcaption>
+    <figcaption class="p-3 text-sm text-gray-700 dark:text-gray-300">Dia 2 van 3: Een deel van de aankooplijst voor Webwiz</figcaption>
     </figure>
     <figure id="dia-3" class="w-full shrink-0 snap-center">
         <img src="images/patchplan.webp" alt="Het patchplan voor Webwiz" loading="lazy" width="1548" height="487" class="aspect-video w-full object-cover">
-        <figcaption class="p-3 text-sm text-gray-700">Dia 3 van 3: Een deel van het patchplan voor Webwiz</figcaption>
+        <figcaption class="p-3 text-sm text-gray-700 dark:text-gray-300">Dia 3 van 3: Een deel van het patchplan voor Webwiz</figcaption>
     </figure>
     </div>
     <nav aria-label="Kies een afbeelding" class="mt-3 flex justify-center gap-2">
-        <a href="#dia-1" class="flex size-10 items-center justify-center rounded-full border-2 border-color-donkergroen bg-gray-200 text-gray-900 hover:bg-gray-300 focus-visible:outline-2 focusvisible:outline-offset-2 focus-visible:outline-yellow-500"><span class="sr-only">Dia</span>1</a>
-        <a href="#dia-2" class="flex size-10 items-center justify-center rounded-full border-2 border-color-donkergroen bg-gray-200 text-gray-900 hover:bg-gray-300 focus-visible:outline-2 focusvisible:outline-offset-2 focus-visible:outline-yellow-500"><span class="sr-only">Dia</span>2</a>
-        <a href="#dia-3" class="flex size-10 items-center justify-center rounded-full border-2 border-color-donkergroen bg-gray-200 text-gray-900 hover:bg-gray-300 focus-visible:outline-2 focusvisible:outline-offset-2 focus-visible:outline-yellow-500"><span class="sr-only">Dia</span>3</a>
+        <a href="#dia-1" class="flex size-10 items-center justify-center rounded-full border-2 border-color-donkergroen bg-gray-200 text-gray-900 hover:bg-gray-300 dark:bg-gray-800 dark:text-gray-50 dark:hover:bg-gray-700 focus-visible:outline-2 focusvisible:outline-offset-2 focus-visible:outline-yellow-500"><span class="sr-only">Dia</span>1</a>
+        <a href="#dia-2" class="flex size-10 items-center justify-center rounded-full border-2 border-color-donkergroen bg-gray-200 text-gray-900 hover:bg-gray-300 dark:bg-gray-800 dark:text-gray-50 dark:hover:bg-gray-700 focus-visible:outline-2 focusvisible:outline-offset-2 focus-visible:outline-yellow-500"><span class="sr-only">Dia</span>2</a>
+        <a href="#dia-3" class="flex size-10 items-center justify-center rounded-full border-2 border-color-donkergroen bg-gray-200 text-gray-900 hover:bg-gray-300 dark:bg-gray-800 dark:text-gray-50 dark:hover:bg-gray-700 focus-visible:outline-2 focusvisible:outline-offset-2 focus-visible:outline-yellow-500"><span class="sr-only">Dia</span>3</a>
 </nav>
 <br>
         <a class="mt-1 text-white px-5 py-2 background-color-donkergroen rounded-lg justify-self-start focus-visible:outline-2 focus-visible:outline-yellow-500" href="portfolio.html">Terug naar portfolio</a>
@@ -90,7 +97,7 @@
 
     </aside>
    </div>
-    <footer class="p-4 mt-4 sm:flex items-center sm:place-content-between clear-both ">
+    <footer class="p-4 mx-4 border-t border-color-donkergroen mt-4 sm:flex items-center sm:place-content-between clear-both ">
         <p>&copy; <span data-jaar>2026</span> Jurre Thielemans</p>
         <a class="sm:float-right px-4 py-2 rounded-lg focus-visible:outline-2 focus-visible:outline-yellow-500" href="portfoliopagina.html">Terug naar boven</a>
     </footer>

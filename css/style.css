@@ -1,33 +1,49 @@
 .donkergroen {
 color: #165e23;
 }
+.dark .donkergroen {
+color: #61ab6e;
+}
 .groen {
     color: #61ab6e
 }
-.lichtgroen {
-    color: #ADFFBD
-}
-footer{
-    background-color:#61ab6e
+.dark .groen {
+    color: #165e23
 }
 .background-color-groen {
     background-color: #61ab6e;
 }
+.dark .background-color-groen {
+    background-color: #165e23;
+}
 .background-color-donkergroen {
     background-color: #165e23;
 }
-.background-color-lichtgroen{
-    background-color: #9BD49E;
-}
 .border-color-donkergroen {
+    border-color: #165e23;
+}
+.dark .border-color-donkergroen {
+    border-color: #61ab6e;
+}
+.border-color-groen {
+    border-color: #61ab6e;
+}
+.dark .border-color-groen {
     border-color: #165e23;
 }
 .text-color-groen {
     text-emphasis-color: #61ab6e;
 }
+.dark .text-color-groen {
+    text-emphasis-color: #165e23;
+}
 .outline-groen {
     outline-style: solid;
     outline-color: #61ab6e;
+}
+.dark .outline-groen {
+    outline-style: solid;
+    outline-color: #165e23;
 }
 body {
 font-family: "Fira Sans", sans-serif;
