@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://lotte-peeters.netlify.app/sitemap.xml
