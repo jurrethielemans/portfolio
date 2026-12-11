@@ -20,11 +20,11 @@
     <script defer src="js/dark-mode.js"></script>
 </head>
 <body class="min-h-screen flex flex-col bg-white text-black dark:bg-gray-900 dark:text-white">
-    <a href="#inhoud" class="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2 focus:rounded-lg focus:bg-white dark:focus:bg-gray-900 focus:px-4 focus:py-2 focus:outline-yellow-500">Ga naar de inhoud</a>
+    <a href="#inhoud" aria-label="ga naar inhoud" class="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2 focus:rounded-lg focus:bg-white dark:focus:bg-gray-900 focus:px-4 focus:py-2 focus:outline-yellow-500">Ga naar de inhoud</a>
     <header class="flex flex-wrap items-center sm:place-content-between border-b border-color-donkergroen mx-4 my-2 justify-between">
         <img class="w-30 mx-8 my-4" src="images/logo.webp" alt="Logo">
         <input type="checkbox" id="menu-knop" class="peer sr-only">
-            <label for="menu-knop" class="cursor-pointer rounded-lg border donkergroen border-color-donkergroen px-3 py-3 mx-8 peer-focus-visible:outline-2 sm:hidden">
+            <label for="menu-knop" aria-label="hoofdmenu" class="cursor-pointer rounded-lg border donkergroen border-color-donkergroen px-3 py-3 mx-8 peer-focus-visible:outline-2 sm:hidden">
             <svg xmlns="http://www.w3.org/2000/svg" 
             viewBox="0 0 24 24" 
             fill="currentColor" 
@@ -51,7 +51,7 @@
                 <li><a href="contact.html" class="block px-3 py-2 font-bold text-3xl groen uppercase rounded-lg focus-visible:outline-2 focus-visible:outline-yellow-500">Contact</a></li>
             </ul>
         </nav>
-        <button type="button" id="modus-knop" class="absolute sm:right-6 right-12 top-8 -translate-y-1/2 border border-color-donkergroen donkergroen rounded-lg bg-gray-200 px-3 py-1 text-sm text-black hover:bg-gray-300 dark:bg-gray-700 dark:text-white dark:hover:bg-gray-600 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-yellow-500">
+        <button type="button" id="modus-knop" aria-label="darkmode-knop" class="absolute sm:right-6 right-12 top-8 -translate-y-1/2 border border-color-donkergroen donkergroen rounded-lg bg-gray-200 px-3 py-1 text-sm text-black hover:bg-gray-300 dark:bg-gray-700 dark:text-white dark:hover:bg-gray-600 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-yellow-500">
             <svg id="zon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-sun preview-icon"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
 
             <svg id="maan" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-moon preview-icon"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"/></svg>
